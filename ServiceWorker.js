@@ -1,9 +1,9 @@
 const cacheName = "Leska's Industries-book test-0.1.0";
 const contentToCache = [
     "Build/build web.loader.js",
-    "Build/build web.framework.js.gz",
-    "Build/build web.data.gz",
-    "Build/build web.wasm.gz",
+    "Build/build web.framework.js",
+    "Build/build web.data",
+    "Build/build web.wasm",
     "TemplateData/style.css"
 
 ];
